@@ -1,0 +1,38 @@
+question and 4 option 
+
+each option asign a vector dimention of next breath node
+
+collect the vector from choosen option EXAMPLE[[0.7, 0.2, 0.1], sum = 1
+                                               [0.2, 0.1, 0.7], sum = 1
+                                               [0.1, 0.5, 0.4], sum = 1
+                                               [0.1, 0.6, 0.4]] sum = 1
+
+perform addtion opration on collected vector  Example = [1.1, 1.4, 1.6] = sum = 4
+
+now scale those final vector by dividing 4    method = "scale down" or "softmax operation"
+
+find the max argument on final vector this step gives you the predicted value for nest node
+
+
+
+------ task to be complited ------
+
+predict - next node  <->
+
+implement hierarchy in model(algo)   <->
+
+optimize the algorithm   <->
+
+optimal weigths   <x>
+
+implement (oops-class) structer for this algorithm   <x>
+
+learnable parameters   <x>
+
+database for question and options   <x>
+
+
+
+
+
+
